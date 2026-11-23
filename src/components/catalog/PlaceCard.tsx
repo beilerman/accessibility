@@ -32,7 +32,11 @@ export function PlaceCard({ place }: { place: PublicPlace }) {
         <div className="flex justify-between gap-3 items-center">
           <span className="eyebrow">{place.category}</span>
           <span className="region-pill">
-            {place.state === "KY" ? "Northern KY" : "Ohio"}
+            {place.state === "KY"
+              ? "Northern KY"
+              : place.state === "TN"
+                ? "Tennessee"
+                : "Ohio"}
           </span>
         </div>
         <h2 id={`place-${place.slug}`} className="font-display card-title">

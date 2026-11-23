@@ -27,9 +27,10 @@ export function DirectorySearch({
       <div>
         <label htmlFor="region">Area</label>
         <select id="region" name="region" defaultValue={filters.region}>
-          <option value="">Both sides of the river</option>
+          <option value="">All regions</option>
           <option value="KY">Northern Kentucky</option>
           <option value="OH">Greater Cincinnati, Ohio</option>
+          <option value="TN">East Tennessee (Pigeon Forge)</option>
         </select>
       </div>
       <div>

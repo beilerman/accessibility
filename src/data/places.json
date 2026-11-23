@@ -7872,7 +7872,7 @@
         ]
       }
     ],
-    "limitations": "Public website information; no on-site audit. Exact parking-to-door connections, thresholds, elevator dimensions and current operation, toilet layouts and adult-changing facilities remain unverified. The linked photo narrative is a 2023–24 group-tour version, with unknown individual photo dates and dated exhibitions. Its blanket free-admission statement differs from the current admission page; use current admission notes.",
+    "limitations": "Public website information plus one firsthand Threshold review; no on-site audit. Exact parking-to-door connections, thresholds, elevator dimensions and current operation, toilet layouts and adult-changing facilities remain unverified. The linked photo narrative is a 2023–24 group-tour version, with unknown individual photo dates and dated exhibitions. Its blanket free-admission statement differs from the current admission page; use current admission notes.",
     "slug": "contemporary-arts-center",
     "evidence_type": "public_website",
     "observed_at": null
@@ -48230,6 +48230,40 @@
         "history": [
           {
             "date": "2026-11-14",
+            "action": "added",
+            "note": "Added from the linked official public source; no field observation or private visitor report is implied."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Jurassic Jungle Boat Ride",
+    "city": "Pigeon Forge",
+    "state": "TN",
+    "category": "Museums & attractions",
+    "address": "2806 Parkway, Pigeon Forge, TN 37863",
+    "website": "https://www.jurassicboatride.com/",
+    "source_url": "https://www.jurassicboatride.com/",
+    "limitations": "Public website information plus one firsthand Threshold review; no on-site audit. The ride's website publishes no accessibility information; everything about boarding here comes from the review. Parking, the route to the boarding platform, any alternative to the steps, restrooms and evacuation procedures remain unverified. Call the ride before visiting.",
+    "checked_at": "2026-11-22",
+    "slug": "jurassic-jungle-boat-ride",
+    "evidence_type": "public_website",
+    "observed_at": null,
+    "facts": [
+      {
+        "domain": "cognitive",
+        "text": "The ride's website gives a phone number to call for information: (865) 908-7599.",
+        "source_url": "https://www.jurassicboatride.com/",
+        "id": "jurassic-jungle-boat-ride.cognitive.1",
+        "source_type": "venue_official",
+        "retrieved_at": "2026-11-22",
+        "published_at": null,
+        "observed_at": null,
+        "review_status": "source_checked",
+        "history": [
+          {
+            "date": "2026-11-22",
             "action": "added",
             "note": "Added from the linked official public source; no field observation or private visitor report is implied."
           }

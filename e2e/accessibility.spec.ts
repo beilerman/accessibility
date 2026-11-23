@@ -5,6 +5,7 @@ import { dateLabel, latestRetrieval, places as publicPlaces } from "../src/lib/c
 import accessPhotos from "../src/data/access-photos.json";
 import accessGuides from "../src/data/access-guides.json";
 const routes = [
+  "/venues/jurassic-jungle-boat-ride",
   "/venues/nku-care-closet",
   "/venues/we-rock-spectrum-northern-kentucky",
   "/venues/fei-house-covington",

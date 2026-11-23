@@ -86,7 +86,11 @@ export default async function PlacePage({
         <div className="detail-heading">
           <p className="eyebrow">
             {p.category} ·{" "}
-            {p.state === "KY" ? "NORTHERN KENTUCKY" : "GREATER CINCINNATI"}
+            {p.state === "KY"
+              ? "NORTHERN KENTUCKY"
+              : p.state === "TN"
+                ? "EAST TENNESSEE"
+                : "GREATER CINCINNATI"}
           </p>
           <h1 className="font-display">{p.name}</h1>
           <p className="flex items-center gap-2 mt-4 text-lg text-muted-foreground">

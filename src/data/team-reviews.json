@@ -230,5 +230,51 @@
         "text": "Be patient: it can take a minute, especially closer to showtime."
       }
     ]
+  },
+  {
+    "id": "jurassic-jungle-boat-ride.team.2026-11-18",
+    "placeSlug": "jurassic-jungle-boat-ride",
+    "reviewer": "Matthew Brothers",
+    "reviewerRole": "Threshold co-owner",
+    "visitContext": "Rode the ride on November 15, 2026.",
+    "visitedAt": "2026-11-15",
+    "reportedAt": "2026-11-18",
+    "points": [
+      {
+        "domain": "mobility",
+        "text": "The ride is barely accessible enough to get on. The rider has to climb two steps to a platform and then shimmy into the boat."
+      },
+      {
+        "domain": "mobility",
+        "text": "If the ride malfunctioned in a way that required passengers to walk off, I'm not sure a fully mobile person could do so without significant effort, much less someone with mobility challenges. As far as I could tell there is only one boat."
+      },
+      {
+        "domain": "sensory",
+        "text": "The ride is about ten sparsely decorated scenes of slow-moving dinosaur animatronics. Jump scares are attempted several times, but the mechanics are so slow that none of them really pack a jolt."
+      }
+    ]
+  },
+  {
+    "id": "contemporary-arts-center.team.2026-11-22",
+    "placeSlug": "contemporary-arts-center",
+    "reviewer": "Matthew Brothers",
+    "reviewerRole": "Threshold co-owner",
+    "visitContext": "Visits with a wheelchair. Visit dates not recorded.",
+    "visitedAt": null,
+    "reportedAt": "2026-11-22",
+    "points": [
+      {
+        "domain": "mobility",
+        "text": "The Contemporary Arts Center has spacious gallery space and multiple elevators, and every nook and cranny is accessible."
+      },
+      {
+        "domain": "mobility",
+        "text": "The black metal catwalk that rises from the lobby to the second floor at a gentle grade is perhaps a missed opportunity."
+      },
+      {
+        "domain": "mobility",
+        "text": "In short, the art is much more challenging than getting around."
+      }
+    ]
   }
 ]
